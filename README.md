@@ -1,10 +1,6 @@
 <!-- ========================================== -->
 <!-- HEADER SECTION                             -->
 <!-- ========================================== -->
-<div align="center">
-  <img src="Anjali Bhalkhede Header.jpg" alt="Anjali Bhalkhede Header" width="100%" style="border-radius: 10px;" />
-</div>
-
 <h1 align="center">Hi, I'm Anjali Bhalkhede 👋</h1>
 <h3 align="center">CSE Undergraduate | Full Stack Developer</h3>
 
@@ -137,7 +133,6 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
     <td width="50%" align="center" valign="top">
       <b>Full Stack Development Intern</b><br><br>
       <a href="sapphirecertificate.png" target="_blank">
-        <!-- Name updated exactly to what you uploaded -->
         <img src="sapphirecertificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
