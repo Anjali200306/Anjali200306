@@ -2,8 +2,8 @@
 <!-- HEADER SECTION                             -->
 <!-- ========================================== -->
 <div align="center">
-  <!-- INSTRUCTIONS: Upload your custom banner image as 'header.png' in this repo -->
-  <img src="header.png" alt="Anjali Bhalkhede Header" width="100%" style="border-radius: 10px;" />
+  <!-- Using your uploaded header image -->
+  <img src="Anjali Bhalkhede Header.jpg" alt="Anjali Bhalkhede Header" width="100%" style="border-radius: 10px;" />
 </div>
 
 <h1 align="center">Hi, I'm Anjali Bhalkhede 👋</h1>
@@ -119,29 +119,47 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
 <!-- ========================================== -->
 <h3>📜 Certifications & Achievements</h3>
 
-<ul>
-  <li>
-    <b>GSSoC 2026</b> - Open Source Track Contributor 
-    <br><img src="https://img.shields.io/badge/GSSoC_2026-Contributor-8A2BE2?style=flat-square&logo=girlscript" alt="GSSoC" />
-  </li>
-  <br>
-  <li>
-    <b>Research Presenter</b> - 21st Aavishkar Inter-College Research Convention (University of Mumbai)
-    <br><i>Presented project: "BotoniiQ: A Medicinal Plant Intelligence and Care System"</i>
-    <br><img src="https://img.shields.io/badge/Aavishkar_2026-Research_Project-success?style=flat-square" alt="Aavishkar" />
-  </li>
-  <br>
-  <li>
-    <b>Full Stack Development Intern</b> - Sapphire InfoCom (Aug 2025 - Nov 2025)
-    <br><i>Conceptualized and developed a full-stack project using the MERN stack.</i>
-    <br><img src="https://img.shields.io/badge/Internship-Complete-blue?style=flat-square" alt="Internship" />
-  </li>
-  <br>
-  <li>
-    <b>MERN Stack Development</b> - Success Classes of Engineering (2024-2025)
-    <br><img src="https://img.shields.io/badge/Course_Completion-Certified-orange?style=flat-square" alt="MERN Course" />
-  </li>
-</ul>
+<table border="0" width="100%">
+  <tr>
+    <!-- Aavishkar Certificate -->
+    <td width="50%" align="center">
+      <b>21st Aavishkar Research Convention</b><br>
+      <i>(University of Mumbai)</i><br><br>
+      <a href="Avishakr.png" target="_blank">
+        <img src="Avishakr.png" alt="Aavishkar Certificate" width="100%" style="border-radius: 8px;" />
+      </a>
+    </td>
+    
+    <!-- GSSoC Badges -->
+    <td width="50%" align="center">
+      <b>GSSoC 2026 Contributor</b><br>
+      <i>(Open Source Track)</i><br><br>
+      <img src="open.png" alt="GSSoC Open Source Track" width="80%" style="margin-bottom: 10px;" />
+      <br>
+      <img src="contributor.png" alt="GSSoC Contributor" width="80%" />
+    </td>
+  </tr>
+  
+  <tr>
+    <!-- MERN Certificate -->
+    <td width="50%" align="center">
+      <b>MERN Stack Development Course</b><br>
+      <i>(Success Classes of Engineering)</i><br><br>
+      <a href="MERN_Certificate.png" target="_blank">
+        <img src="MERN_Certificate.png" alt="MERN Certificate" width="100%" style="border-radius: 8px;" />
+      </a>
+    </td>
+    
+    <!-- Sapphire Certificate -->
+    <td width="50%" align="center">
+      <b>Full Stack Development Intern</b><br>
+      <i>(Sapphire InfoCom)</i><br><br>
+      <a href="sapphire_certificate.png" target="_blank">
+        <img src="sapphire_certificate.png" alt="Sapphire Internship Certificate" width="100%" style="border-radius: 8px;" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <hr>
 
