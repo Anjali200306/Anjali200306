@@ -2,7 +2,6 @@
 <!-- HEADER SECTION                             -->
 <!-- ========================================== -->
 <div align="center">
-  <!-- Using your uploaded header image -->
   <img src="Anjali Bhalkhede Header.jpg" alt="Anjali Bhalkhede Header" width="100%" style="border-radius: 10px;" />
 </div>
 
@@ -119,7 +118,6 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
 <!-- ========================================== -->
 <h3>📜 Certifications & Achievements</h3>
 
-<!-- Using valign="top" so text aligns to the top, and fixed heights so everything is uniform -->
 <table border="0" width="100%" align="center">
   <tr>
     <td width="50%" align="center" valign="top">
@@ -138,14 +136,13 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
   <tr>
     <td width="50%" align="center" valign="top">
       <b>Full Stack Development Intern</b><br><br>
-      <a href="sapphire_certificate.png" target="_blank">
-        <!-- I used the absolute raw URL here to force GitHub to find the image -->
-        <img src="https://raw.githubusercontent.com/Anjali200306/Anjali200306/main/sapphire_certificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
+      <a href="sapphirecertificate.png" target="_blank">
+        <!-- Name updated exactly to what you uploaded -->
+        <img src="sapphirecertificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <b>GSSoC 2026 Contributor</b><br><br>
-      <!-- Placed side by side to match the height of the certificates -->
       <img src="open.png" alt="GSSoC Track" height="115" style="border-radius: 8px;" />
       <img src="contributor.png" alt="GSSoC Contributor" height="115" style="border-radius: 8px;" />
     </td>
@@ -160,10 +157,8 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
 <h3>📊 GitHub Analytics</h3>
 
 <div align="center">
-  <!-- Standard Stats Card -->
   <img src="https://github-readme-stats.vercel.app/api?username=Anjali200306&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Anjali's GitHub Stats" width="48%" />
   
-  <!-- Top Languages Card -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjali200306&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" width="40%" />
 </div>
 
