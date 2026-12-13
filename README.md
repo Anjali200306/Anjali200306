@@ -119,13 +119,12 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
 <!-- ========================================== -->
 <h3>📜 Certifications & Achievements</h3>
 
-<!-- Using a 2x2 table with fixed heights for perfect alignment -->
+<!-- Using valign="top" so text aligns to the top, and fixed heights so everything is uniform -->
 <table border="0" width="100%" align="center">
   <tr>
     <td width="50%" align="center" valign="top">
       <b>21st Aavishkar Research Convention</b><br><br>
       <a href="Avishakr.png" target="_blank">
-        <!-- height="250" forces all certificates to be the exact same size -->
         <img src="Avishakr.png" alt="Aavishkar Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
@@ -140,14 +139,15 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
     <td width="50%" align="center" valign="top">
       <b>Full Stack Development Intern</b><br><br>
       <a href="sapphire_certificate.png" target="_blank">
-        <!-- Ensure the file name matches EXACTLY what is in your repo -->
-        <img src="sapphire_certificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
+        <!-- I used the absolute raw URL here to force GitHub to find the image -->
+        <img src="https://raw.githubusercontent.com/Anjali200306/Anjali200306/main/sapphire_certificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
     <td width="50%" align="center" valign="top">
       <b>GSSoC 2026 Contributor</b><br><br>
-      <img src="open.png" alt="GSSoC Track" height="115" style="margin-bottom: 10px;" /><br>
-      <img src="contributor.png" alt="GSSoC Contributor" height="115" />
+      <!-- Placed side by side to match the height of the certificates -->
+      <img src="open.png" alt="GSSoC Track" height="115" style="border-radius: 8px;" />
+      <img src="contributor.png" alt="GSSoC Contributor" height="115" style="border-radius: 8px;" />
     </td>
   </tr>
 </table>
