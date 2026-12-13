@@ -2,8 +2,8 @@
 <!-- HEADER SECTION                             -->
 <!-- ========================================== -->
 <div align="center">
-  <!-- This generates a clean banner with your name on a background -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,2,6,12,30&height=200&section=header&text=Anjali%20Bhalkhede&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
+  <!-- Using your uploaded header image -->
+  <img src="Anjali Bhalkhede Header.jpg" alt="Anjali Bhalkhede Header" width="100%" style="border-radius: 10px;" />
 </div>
 
 <h1 align="center">Hi, I'm Anjali Bhalkhede 👋</h1>
@@ -119,32 +119,35 @@ Outside of coding, I'm constantly exploring data structures, algorithms, and ope
 <!-- ========================================== -->
 <h3>📜 Certifications & Achievements</h3>
 
-<!-- Using a table to keep images small and side-by-side -->
+<!-- Using a 2x2 table with fixed heights for perfect alignment -->
 <table border="0" width="100%" align="center">
   <tr>
-    <td width="25%" align="center" valign="top">
-      <b>Aavishkar Convention</b><br><br>
+    <td width="50%" align="center" valign="top">
+      <b>21st Aavishkar Research Convention</b><br><br>
       <a href="Avishakr.png" target="_blank">
-        <!-- width="200" keeps the image small -->
-        <img src="Avishakr.png" alt="Aavishkar Certificate" width="200" style="border-radius: 8px;" />
+        <!-- height="250" forces all certificates to be the exact same size -->
+        <img src="Avishakr.png" alt="Aavishkar Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
-    <td width="25%" align="center" valign="top">
-      <b>MERN Stack Course</b><br><br>
+    <td width="50%" align="center" valign="top">
+      <b>MERN Stack Development Course</b><br><br>
       <a href="MERN_Certificate.png" target="_blank">
-        <img src="MERN_Certificate.png" alt="MERN Certificate" width="200" style="border-radius: 8px;" />
+        <img src="MERN_Certificate.png" alt="MERN Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
-    <td width="25%" align="center" valign="top">
-      <b>Sapphire Internship</b><br><br>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <b>Full Stack Development Intern</b><br><br>
       <a href="sapphire_certificate.png" target="_blank">
-        <img src="sapphire_certificate.png" alt="Sapphire Internship Certificate" width="200" style="border-radius: 8px;" />
+        <!-- Ensure the file name matches EXACTLY what is in your repo -->
+        <img src="sapphire_certificate.png" alt="Sapphire Internship Certificate" height="250" style="border-radius: 8px;" />
       </a>
     </td>
-    <td width="25%" align="center" valign="top">
-      <b>GSSoC 2026</b><br><br>
-      <img src="open.png" alt="GSSoC Track" width="200" style="margin-bottom: 10px;" /><br>
-      <img src="contributor.png" alt="GSSoC Contributor" width="200" />
+    <td width="50%" align="center" valign="top">
+      <b>GSSoC 2026 Contributor</b><br><br>
+      <img src="open.png" alt="GSSoC Track" height="115" style="margin-bottom: 10px;" /><br>
+      <img src="contributor.png" alt="GSSoC Contributor" height="115" />
     </td>
   </tr>
 </table>
